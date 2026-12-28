@@ -50,18 +50,18 @@
     "samples:validate": "vitest run tests/samples-validate.test.ts"
   },
   "dependencies": {
-    "fflate": "0.8.2",
-    "three": "0.187.0"
+    "fflate": "0.8.4",
+    "three": "0.188.0"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
     "@types/node": "22.19.17",
-    "@types/three": "0.187.0",
+    "@types/three": "0.188.0",
     "@webgpu/types": "0.1.74",
-    "eslint": "10.14.0",
-    "prettier": "3.10.1",
+    "eslint": "10.17.0",
+    "prettier": "3.10.3",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.72.2",
+    "typescript-eslint": "8.77.0",
     "vite": "7.3.7",
     "vitest": "4.1.12"
   }
